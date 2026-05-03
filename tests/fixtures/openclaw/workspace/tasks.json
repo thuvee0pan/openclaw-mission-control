@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "updatedAt": "2026-05-03T07:34:00.000Z",
+  "phases": [
+    { "id": "phase-1", "title": "Foundation + live data plumbing + Tasks", "status": "done" },
+    { "id": "phase-2", "title": "Calendar + Projects", "status": "done" },
+    { "id": "phase-3", "title": "Memory + Docs", "status": "done" },
+    { "id": "phase-4", "title": "Visual Office", "status": "done" },
+    { "id": "phase-5", "title": "E2E full automation testing and coverage", "status": "in_progress" }
+  ],
+  "tasks": [
+    {
+      "id": "mc-001",
+      "title": "Explore real OpenClaw workspace data for Mission Control",
+      "status": "done",
+      "owner": "Sara",
+      "projectId": "mission-control",
+      "priority": "high",
+      "createdAt": "2026-05-03T07:00:00.000Z",
+      "updatedAt": "2026-05-03T07:10:00.000Z",
+      "notes": ["Audit complete."]
+    },
+    {
+      "id": "mc-010",
+      "title": "Design Phase 5 E2E automation + coverage plan",
+      "status": "in_progress",
+      "owner": "Sara",
+      "projectId": "mission-control",
+      "priority": "high",
+      "createdAt": "2026-05-03T07:34:00.000Z",
+      "updatedAt": "2026-05-03T07:40:00.000Z",
+      "notes": ["Playwright + Vitest fixture strategy is in progress."]
+    }
+  ],
+  "projects": [
+    {
+      "id": "mission-control",
+      "name": "Den / Mission Control",
+      "status": "active",
+      "owner": "Sara",
+      "summary": "A localhost command center for Thuvee's OpenClaw crew.",
+      "workspacePath": "/tmp/mission-control"
+    }
+  ]
+}

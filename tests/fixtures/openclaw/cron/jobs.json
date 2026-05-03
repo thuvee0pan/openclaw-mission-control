@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "jobs": [
+    {
+      "id": "morning-brief",
+      "label": "Morning Brief",
+      "kind": "cron",
+      "schedule": "0 7 * * *",
+      "nextRunAt": "2026-05-04T01:30:00.000Z",
+      "enabled": true
+    },
+    {
+      "id": "nightly-memory",
+      "label": "Nightly Memory Consolidation",
+      "kind": "cron",
+      "schedule": "30 23 * * *",
+      "nextRunAt": "2026-05-03T18:00:00.000Z",
+      "enabled": true
+    }
+  ]
+}

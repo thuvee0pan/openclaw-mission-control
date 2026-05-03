@@ -1,0 +1,8 @@
+{
+  "agents": {
+    "list": [
+      { "id": "main" },
+      { "id": "finance" }
+    ]
+  }
+}
